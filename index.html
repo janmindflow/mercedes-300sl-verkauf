@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercedes-Benz 300 SL (R107) · 1986 · Signalrot – zu verkaufen</title>
+<meta name="description" content="Mercedes-Benz 300 SL Roadster (R107), Baujahr 1986, Signalrot, schwarzes Verdeck. Gepflegter Oldtimer aus Privathand. Preis auf Anfrage.">
+<!-- PREVIEW: solange Platzhalter-Daten drin sind, nicht von Suchmaschinen indexieren. Vor dem finalen Launch entfernen. -->
+<meta name="robots" content="noindex, nofollow">
+
+<!-- ============================================================
+     ENTWURF v0.1 — PLATZHALTER-DATEN
+     Alles was mit  [[ ... ]]  markiert ist, bitte durch echte
+     Angaben ersetzen. Suche einfach nach "[[" in dieser Datei.
+     ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#141210; --bg-2:#1c1916; --surface:#211d19; --line:#332e28;
+    --text:#f3efe9; --muted:#a89f95; --red:#c1121c; --red-bright:#e0202c;
+    --chrome:#cfd3d8; --gold:#c9a86a;
+    --maxw:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:"Inter",system-ui,-apple-system,sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.15}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red-bright);font-weight:600}
+  .ph{color:var(--gold);border-bottom:1px dashed var(--gold);cursor:help}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(20,18,16,.82);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:"Playfair Display",serif;font-size:1.05rem;letter-spacing:.02em}
+  .brand b{color:var(--red-bright)}
+  .nav-links{display:flex;gap:28px;font-size:.9rem}
+  .nav-links a{color:var(--muted);text-decoration:none;transition:color .2s}
+  .nav-links a:hover{color:var(--text)}
+  @media(max-width:720px){.nav-links{display:none}}
+
+  /* HERO */
+  .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;
+    background:#000;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82}
+  .hero::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(20,18,16,.35) 0%,rgba(20,18,16,.15) 45%,rgba(20,18,16,.92) 100%)}
+  .hero-content{position:relative;z-index:2;padding:0 0 68px}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.6rem);margin:.35em 0 .2em;font-weight:700;text-shadow:0 2px 30px rgba(0,0,0,.5)}
+  .hero .sub{font-size:clamp(1rem,2.2vw,1.35rem);color:#e8e2da;max-width:30ch}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;
+    font-size:.82rem;font-weight:500;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(4px)}
+  .chip.price{background:var(--red);border-color:var(--red-bright);font-weight:600;letter-spacing:.02em}
+  .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;
+    padding:14px 30px;border-radius:8px;margin-top:28px;transition:background .2s,transform .2s;
+    box-shadow:0 8px 30px rgba(193,18,28,.35)}
+  .btn:hover{background:var(--red-bright);transform:translateY(-2px)}
+
+  /* SECTION */
+  section{padding:88px 0}
+  .section-head{margin-bottom:44px;max-width:640px}
+  .section-head h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-top:10px}
+
+  /* ECKDATEN */
+  .specs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .spec{background:var(--surface);padding:24px 22px}
+  .spec .k{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .spec .v{font-family:"Playfair Display",serif;font-size:1.5rem;margin-top:8px}
+
+  /* GALERIE */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .gallery figure{position:relative;overflow:hidden;border-radius:10px;cursor:pointer;background:#000;aspect-ratio:4/3}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease,opacity .3s}
+  .gallery figure:hover img{transform:scale(1.06);opacity:.9}
+  .gallery figure:first-child{grid-column:span 2;grid-row:span 2}
+  @media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery figure:first-child{grid-column:span 2}}
+  @media(max-width:520px){.gallery{grid-template-columns:1fr}.gallery figure:first-child{grid-column:span 1}}
+
+  /* BESCHREIBUNG */
+  .prose{max-width:720px;font-size:1.08rem;color:#e3ddd5}
+  .prose p{margin-bottom:1.1em}
+  .prose h3{font-size:1.4rem;margin:1.6em 0 .5em}
+  .prose ul{margin:.4em 0 1.2em 1.2em}
+  .prose li{margin:.3em 0}
+  .bg-alt{background:var(--bg-2)}
+
+  /* KONTAKT */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr;gap:32px}}
+  .field{margin-bottom:18px}
+  .field label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:7px}
+  .field input,.field textarea{width:100%;background:var(--bg);border:1px solid var(--line);
+    color:var(--text);border-radius:8px;padding:13px 15px;font:inherit;transition:border-color .2s}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--red)}
+  .contact-info a{color:var(--red-bright);text-decoration:none}
+  .contact-info .big{font-size:1.3rem;font-family:"Playfair Display",serif;margin:6px 0 24px}
+
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:.82rem}
+  footer .disclaimer{margin-top:14px;max-width:70ch;line-height:1.6}
+
+  /* LIGHTBOX */
+  .lb{position:fixed;inset:0;background:rgba(8,7,6,.95);z-index:100;display:none;
+    align-items:center;justify-content:center;padding:24px}
+  .lb.open{display:flex}
+  .lb img{max-width:94vw;max-height:88vh;border-radius:6px;box-shadow:0 20px 80px rgba(0,0,0,.7)}
+  .lb button{position:absolute;background:none;border:none;color:#fff;cursor:pointer;font-size:2.4rem;line-height:1}
+  .lb .x{top:18px;right:26px}.lb .prev{left:20px;top:50%}.lb .next{right:20px;top:50%}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <span class="brand">Mercedes-Benz <b>300&nbsp;SL</b></span>
+    <nav class="nav-links">
+      <a href="#eckdaten">Eckdaten</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#beschreibung">Beschreibung</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="assets/img/hero.jpg" alt="Mercedes-Benz 300 SL R107 in Signalrot, Frontansicht">
+  <div class="wrap hero-content">
+    <span class="eyebrow">Oldtimer aus Privathand</span>
+    <h1>300&nbsp;SL Roadster<br>Signalrot, 1986</h1>
+    <p class="sub">Der zeitlose R107 – ein Stück Mercedes-Geschichte, gepflegt und fahrbereit.</p>
+    <div class="hero-badges">
+      <span class="chip">Baujahr 1986</span>
+      <span class="chip">Baureihe R107</span>
+      <span class="chip">Signalrot</span>
+      <span class="chip price">Preis auf Anfrage</span>
+    </div>
+    <a href="#kontakt" class="btn">Kontakt aufnehmen →</a>
+  </div>
+</section>
+
+<!-- ECKDATEN -->
+<section id="eckdaten">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Auf einen Blick</span>
+      <h2>Eckdaten</h2>
+    </div>
+    <div class="specs">
+      <div class="spec"><div class="k">Modell</div><div class="v">300 SL (R107)</div></div>
+      <div class="spec"><div class="k">Erstzulassung</div><div class="v">1986</div></div>
+      <div class="spec"><div class="k">Karosserie</div><div class="v">Roadster</div></div>
+      <div class="spec"><div class="k">Außenfarbe</div><div class="v">Signalrot</div></div>
+      <div class="spec"><div class="k">Verdeck</div><div class="v">Schwarz</div></div>
+      <div class="spec"><div class="k">Kilometerstand</div><div class="v"><span class="ph" title="Bitte km-Stand ergänzen">[[ km ]]</span></div></div>
+      <div class="spec"><div class="k">Getriebe</div><div class="v"><span class="ph" title="Automatik / Schaltung?">[[ Getriebe ]]</span></div></div>
+      <div class="spec"><div class="k">Hubraum / Motor</div><div class="v"><span class="ph" title="z. B. 3.0 R6">[[ Motor ]]</span></div></div>
+      <div class="spec"><div class="k">HU / TÜV</div><div class="v"><span class="ph" title="Datum der nächsten HU">[[ HU-Datum ]]</span></div></div>
+      <div class="spec"><div class="k">Zulassung</div><div class="v"><span class="ph" title="H-Kennzeichen? Saison?">[[ H-Kennz.? ]]</span></div></div>
+      <div class="spec"><div class="k">Innenausstattung</div><div class="v"><span class="ph" title="Leder/Stoff, Farbe">[[ Leder … ]]</span></div></div>
+      <div class="spec"><div class="k">Standort</div><div class="v"><span class="ph" title="Stadt/PLZ fürs Inserat">[[ Ort ]]</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie" class="bg-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Impressionen</span>
+      <h2>Galerie</h2>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure><img src="assets/img/hero.jpg" alt="Frontansicht"></figure>
+      <figure><img src="assets/img/01-seite-rechts.jpg" alt="Seitenansicht rechts"></figure>
+      <figure><img src="assets/img/02-seite-links.jpg" alt="Seitenansicht links"></figure>
+      <figure><img src="assets/img/03-front-links.jpg" alt="Front schräg links"></figure>
+      <figure><img src="assets/img/05-heck.jpg" alt="Heckansicht"></figure>
+      <figure><img src="assets/img/06-seite-bluete.jpg" alt="Seitenansicht vor Blütenhecke"></figure>
+      <figure><img src="assets/img/07-front-bluete.jpg" alt="Frontansicht vor Blütenhecke"></figure>
+      <figure><img src="assets/img/08-heck-links.jpg" alt="Heck schräg links"></figure>
+      <figure><img src="assets/img/09-front-gerade.jpg" alt="Frontansicht gerade"></figure>
+      <figure><img src="assets/img/10-seite-rechts2.jpg" alt="Seitenansicht rechts, Detail"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- BESCHREIBUNG -->
+<section id="beschreibung">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Zum Fahrzeug</span>
+      <h2>Beschreibung</h2>
+    </div>
+    <div class="prose">
+      <p><em class="ph" title="Freitext ersetzen">[[ Einleitender Absatz: Warum ist dieser 300 SL besonders? Historie,
+      Vorbesitzer, Pflegezustand … ]]</em></p>
+      <p>Der Mercedes-Benz 300 SL der Baureihe R107 gilt als einer der elegantesten
+      Roadster seiner Zeit. Dieses Exemplar in Signalrot mit schwarzem Verdeck …
+      <span class="ph" title="fortsetzen">[[ weiter ausführen ]]</span></p>
+      <h3>Ausstattung &amp; Besonderheiten</h3>
+      <ul>
+        <li><span class="ph" title="z. B. elektr. Fensterheber">[[ Ausstattung 1 ]]</span></li>
+        <li><span class="ph" title="z. B. Anhängerkupplung (auf Fotos sichtbar)">[[ Ausstattung 2 – z. B. Anhängerkupplung ]]</span></li>
+        <li><span class="ph" title="z. B. Servicehistorie / Scheckheft">[[ Ausstattung 3 ]]</span></li>
+      </ul>
+      <h3>Zustand</h3>
+      <p><span class="ph" title="Ehrliche Zustandsbeschreibung inkl. eventueller Mängel">[[ Ehrliche Beschreibung von Lack, Technik, Interieur,
+      bekannten Mängeln … ]]</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="bg-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Interesse?</span>
+      <h2>Kontakt</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Bei ernsthaftem Interesse, für weitere Fotos, Unterlagen oder eine
+        Besichtigung erreichen Sie mich gerne per E-Mail:</p>
+        <p class="big"><a href="#" id="mail-link" title="wird beim Deploy gesetzt">[[ email@beispiel.de ]]</a></p>
+        <p style="color:var(--muted);font-size:.9rem">Preis auf Anfrage. Der Verkauf erfolgt privat unter
+        Ausschluss jeglicher Gewährleistung.</p>
+      </div>
+
+      <!-- Netlify Forms: funktioniert automatisch beim Deploy auf Netlify -->
+      <form name="anfrage" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="anfrage">
+        <p style="display:none"><label>Nicht ausfüllen: <input name="bot-field"></label></p>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">Ihre E-Mail</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="msg">Nachricht</label>
+          <textarea id="msg" name="nachricht" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn" style="margin-top:6px;border:none;cursor:pointer">Anfrage senden →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">Mercedes-Benz <b>300&nbsp;SL</b></span> · Privatverkauf · 2026
+    <p class="disclaimer">Privatverkauf, keine Garantie/Gewährleistung, keine Rücknahme.
+    Angaben nach bestem Wissen. Fahrgestellnummer und vollständige Anschrift werden aus
+    Sicherheitsgründen nur bei ernsthaftem Interesse persönlich mitgeteilt.</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb">
+  <button class="x" aria-label="Schließen">&times;</button>
+  <button class="prev" aria-label="Zurück">&#8249;</button>
+  <img src="" alt="">
+  <button class="next" aria-label="Weiter">&#8250;</button>
+</div>
+
+<script>
+  // Lightbox
+  const figs=[...document.querySelectorAll('#gallery img')];
+  const lb=document.getElementById('lb'), lbImg=lb.querySelector('img');
+  let idx=0;
+  const show=i=>{idx=(i+figs.length)%figs.length;lbImg.src=figs[idx].src;lbImg.alt=figs[idx].alt;};
+  figs.forEach((im,i)=>im.addEventListener('click',()=>{show(i);lb.classList.add('open');}));
+  lb.querySelector('.x').onclick=()=>lb.classList.remove('open');
+  lb.querySelector('.next').onclick=e=>{e.stopPropagation();show(idx+1);};
+  lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(idx-1);};
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open');});
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')lb.classList.remove('open');
+    if(e.key==='ArrowRight')show(idx+1); if(e.key==='ArrowLeft')show(idx-1);});
+
+  // E-Mail-Adresse erst per JS zusammensetzen (leichter Spamschutz).
+  // Beim Deploy: die beiden Teile unten durch deine echte Adresse ersetzen.
+  (function(){
+    var user="[[email]]", dom="[[domain.de]]";        // <-- HIER echte Adresse eintragen
+    var a=document.getElementById('mail-link');
+    if(user.indexOf('[[')===-1){a.textContent=user+'@'+dom;a.href='mailto:'+user+'@'+dom;}
+  })();
+</script>
+</body>
+</html>
